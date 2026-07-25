@@ -1,1 +1,72 @@
 @import 'font.css';
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins';
+    background: #333333a5;
+}
+
+.container {
+    width: min(1170px, 100%);
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.nav {
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+.nav__list {
+    display: flex;
+    align-items: center;
+    column-gap: 33px;
+}
+
+.nav__link, .nav__contacts, .nav__number {
+    font-size: 15px;
+    color: #000;
+    font-weight: 600;
+}
+
+.nav__item:first-child {
+    margin-right: 102px;
+}
+
+.nav__contacts {
+    position: relative;
+    display: flex;
+    gap: 63.76px;
+}
+
+.nav__span-account::before {
+    content: '';
+    position: absolute;
+    height: 19px;
+    width: 1px;
+    background: #DAD8D8;
+    right: 170px;
+}
+
+.nav__phone-link {
+    display: flex;
+    align-items: center;
+    gap: 7.67px;
+}
